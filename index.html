@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Facebook – Log In</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="page" role="main">
+    <section class="promo" aria-label="Description">
+      <h1>facebook</h1>
+      <p>Facebook helps you connect and share with the people in your life.</p>
+    </section>
+
+    <section aria-label="Login form">
+      <div class="card" role="region" aria-labelledby="login-title">
+        <h2 id="login-title" class="visually-hidden">Log in to Facebook</h2>
+
+        <form action="#" method="post" novalidate>
+          <label for="email" class="visually-hidden">Email address or phone number</label>
+          <input
+            class="input"
+            id="email"
+            name="email"
+            type="text"
+            placeholder="Email address or phone number"
+            autocomplete="username"
+            required
+          />
+
+          <label for="password" class="visually-hidden">Password</label>
+          <input
+            class="input"
+            id="password"
+            name="password"
+            type="password"
+            placeholder="Password"
+            autocomplete="current-password"
+            required
+            minlength="6"
+          />
+
+          <button class="btn primary" type="submit">Log in</button>
+
+          <a class="link" href="#">Forgotten password?</a>
+
+          <div class="divider" aria-hidden="true">or</div>
+
+          <button class="btn secondary" type="button">Create new account</button>
+        </form>
+
+        <p class="note">Demo UI for learning purposes. Not affiliated with Facebook.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer aria-label="Languages and info">
+    <ul class="langs">
+      <li><a href="#">English (US)</a></li>
+      <li><a href="#">English (UK)</a></li>
+      <li><a href="#">Deutsch</a></li>
+      <li><a href="#">Français (France)</a></li>
+      <li><a href="#">Español</a></li>
+      <li><a href="#">Türkçe</a></li>
+      <li><a href="#">Русский</a></li>
+      <li><a href="#">العربية</a></li>
+      <li><a href="#">More…</a></li>
+    </ul>
+    <div>© 2025 Demo — This page is not associated with Facebook.</div>
+  </footer>
+</body>
+</html>
